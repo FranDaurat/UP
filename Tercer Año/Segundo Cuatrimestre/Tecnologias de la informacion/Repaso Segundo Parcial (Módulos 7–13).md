@@ -188,7 +188,7 @@
 ⭐ **1.** **Nanotecnología: qué es, para qué sirve y ejemplos.**
 
 > [!success]- Respuesta
-> **Qué es:** campo de las ciencias aplicadas dedicado al **control y manipulación de la materia a nanoescala**, a nivel de átomos y moléculas . La diferencia con las ciencias tradicionales es que estas tratan átomos y moléculas en conjunto, mientras que la nanociencia los trabaja de forma individual (discriminada).
+> **Qué es:** campo de las ciencias aplicadas dedicado al **control y manipulación de la materia a nanoescala**, a nivel de átomos y moléculas . 
 > **Para qué sirve:** permite crear productos nuevos o mejorar los existentes. Áreas principales:
 > - **Materiales:** más resistentes y con características particulares (pantallas de tablets).
 > - **Electrónica:** miniaturización de componentes (chips súper flexibles).
@@ -225,11 +225,11 @@
 ⭐ **5.** **Definir cibercultura.**
 
 > [!success]- Respuesta
-> Es la **cultura que surge del uso del ordenador** para la comunicación, el entretenimiento y el mercado electrónico; una cultura **nacida del uso de las TIC como Internet**. Abarca ámbitos como las redes sociales, los polos tecnológicos, la impresión 3D y la alfabetización digital.
+> Es la cultura que surge del uso de las nuevas tecnologías de la información y la comunicación —principalmente Internet— para la comunicación, el entretenimiento y el comercio electrónico.
 
 ⭐ **6.** **¿Qué es ChatGPT, para qué sirve y ejemplos?**
 
 > [!success]- Respuesta
-> **Qué es:** una aplicación de **IA generativa** desarrollada por **OpenAI**, basada en **GPT (Generative Pre-trained Transformer)**, una familia de modelos de **redes neuronales** con arquitectura de transformadores. Se usa desde su web creando una cuenta y escribiendo en la barra de chat, en español u otros idiomas.
+> Es una aplicación de **IA generativa** desarrollada por **OpenAI**, basada en **GPT** una familia de modelos de **redes neuronales**. Se usa desde su web creando una cuenta y escribiendo en la barra de chat, en español u otros idiomas.
 > **Para qué sirve:** mantener conversaciones y **generar texto** a partir de lo que se le pide, respondiendo en lenguaje natural.
 > **Ejemplos:** redactar y corregir textos (mails, resúmenes, ensayos), responder dudas y explicar temas de estudio, traducir idiomas, resumir documentos y generar o explicar código.
