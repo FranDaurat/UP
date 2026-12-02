@@ -1,8 +1,8 @@
-# Hilton — dominios in-scope
+- [x] # Hilton — dominios in-scope
 
 Actualizado: 2026-11-25. 66 dominios in-scope. 129 subdominios Shodan medidos; 2 sin conteo por créditos. Sin duplicados.
 
-Tier A core: `hilton.com`, iOS `id635150066`, Android `com.hilton.android.hhonors`. No se consultaron para no gastar créditos.
+- [x] Tier A core: `hilton.com`, iOS `id635150066`, Android `com.hilton.android.hhonors`. No se consultaron para no gastar créditos.
 
 ## Inventario
 
